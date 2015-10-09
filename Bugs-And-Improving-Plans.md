@@ -5,5 +5,5 @@ http://www.ece.lehigh.edu/~zhou/
 ## bug:
 1. inline elements do not fit well when browser is narrow, e.g. personnel page
 2. penghe and lian should be marked as Ph.D student rather than Ph.D candidate
-## improving plan
+## improving plan:
 1. use the responsive web design
